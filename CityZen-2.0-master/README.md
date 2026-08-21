@@ -116,5 +116,5 @@ We are actively working to improve the UI and model accuracy.
 If you want to contribute, feel free to fork the repo and submit a pull request.
 ---
 ### 👨‍💻 Authors
-Project by Rahul, Ayush, Rishu and Ritesh
+Project by Lovish
 Built with ❤️ for Smart City Management
